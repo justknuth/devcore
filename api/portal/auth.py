@@ -8,7 +8,6 @@ User = get_user_model()
 class JWTAuth(HttpBearer):
     def authenticate(self, request, token):
         try:
-            # In a real app, ensure SECRET_KEY and algorithms are securely configured
             payload = jwt.decode(token, settings.SECRET_KEY, algorithms=["HS256"])
             user = User.objects.get(id=payload["user_id"])
             return user
