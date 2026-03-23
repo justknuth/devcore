@@ -15,7 +15,7 @@ Before you begin the conquest, ensure you have the following installed:
 
 ---
 
-## 🗡️ Backend Setup (Django)
+## Backend Setup (Django)
 
 1. **Navigate to the backend directory:**
    `cd api`
