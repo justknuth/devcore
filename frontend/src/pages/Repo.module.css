@@ -1,0 +1,66 @@
+.sidebar {
+  width: 280px;
+  border-left: 1px solid var(--border-hard);
+  background-color: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.header {
+  height: 48px;
+  border-bottom: 1px solid var(--border-hard);
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  color: var(--text-muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.subHeader {
+  padding: 12px 16px;
+  font-size: 12px;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-soft);
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-base);
+}
+
+.fileList {
+  list-style: none;
+  padding: 8px 0;
+  margin: 0;
+  overflow-y: auto;
+}
+
+.fileItem {
+  padding: 8px 16px;
+  font-size: 13px;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.1s ease;
+}
+
+.fileItem:hover {
+  background-color: var(--bg-highlight);
+  color: var(--text-main);
+}
+
+.fileItem.active {
+  background-color: var(--bg-highlight);
+  color: var(--accent-primary);
+  border-left: 2px solid var(--accent-primary);
+  padding-left: 14px;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+  opacity: 0.7;
+}

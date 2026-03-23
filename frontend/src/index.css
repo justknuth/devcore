@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+  --bg-color: #0f172a;
+  --text-color: #e2e8f0;
+  --accent-blue: #007dc1;
+  --accent-green: #10b981;
+  --border-color: #334155;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'JetBrains Mono', monospace;
+  line-height: 1.6;
+  padding: 2rem;
+}
+
+h1 {
+  color: var(--accent-blue);
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+p.subtitle {
+  color: var(--accent-green);
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.model-card {
+  background-color: #1e293b;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.model-card h2 {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+  color: var(--accent-blue);
+  font-size: 1.5rem;
+}
+
+pre {
+  background-color: #000000;
+  padding: 1.25rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  border: 1px solid var(--border-color);
+}
+
+code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.95rem;
+  color: #e2e8f0;
+}

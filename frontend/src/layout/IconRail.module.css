@@ -1,0 +1,46 @@
+.rail {
+  width: 48px;
+  height: 100%;
+  background-color: var(--bg-surface);
+  border-right: 1px solid var(--border-hard);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 0;
+  gap: 24px;
+}
+
+.iconButton {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  transition: color 0.1s ease, background-color 0.1s ease;
+}
+
+.iconButton:hover {
+  color: var(--text-main);
+  background-color: var(--bg-highlight);
+}
+
+.iconButton.active {
+  color: var(--accent-primary);
+  border-left: 2px solid var(--accent-primary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.settingsButton {
+  margin-top: auto;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.5;
+}

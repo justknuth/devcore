@@ -1,0 +1,177 @@
+.commentNode {
+  display: flex;
+  margin-top: 16px;
+  position: relative;
+}
+
+.threadLine {
+  width: 2px;
+  background-color: var(--border-color);
+  margin-right: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.threadLine:hover {
+  background-color: var(--accent-primary);
+}
+
+.commentContentWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.commentMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.collapseBtn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0;
+  font-size: 12px;
+}
+
+.collapseBtn:hover {
+  color: var(--text-primary);
+}
+
+.author {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.bullet {
+  color: var(--border-color);
+}
+
+.commentBody {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.commentActions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 12px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.actionBtn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+}
+
+.replyBox {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.replyInput {
+  width: 100%;
+  min-height: 80px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 12px;
+  color: var(--text-primary);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.replyInput:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.replyActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.btn {
+  background: none;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.primaryBtn {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.primaryBtn:hover:not(:disabled) {
+  background-color: #0096e8;
+  border-color: #0096e8;
+}
+
+.nestedReplies {
+  margin-top: 8px;
+}
+
+.continueThreadBtn {
+  background: none;
+  border: none;
+  color: var(--accent-primary);
+  font-size: 12px;
+  cursor: pointer;
+  padding: 8px 0;
+  margin-top: 8px;
+}
+
+.continueThreadBtn:hover {
+  text-decoration: underline;
+}
+
+.collapsedComment {
+  padding: 8px 0;
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.collapsedComment:hover {
+  color: var(--text-primary);
+}

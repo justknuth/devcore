@@ -1,0 +1,45 @@
+.shell {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-base);
+  overflow: hidden;
+}
+
+.mainArea {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.header {
+  height: 48px;
+  min-height: 48px;
+  border-bottom: 1px solid var(--border-hard);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  justify-content: space-between;
+  background-color: var(--bg-surface);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+}
+
+.breadcrumbCurrent {
+  color: var(--text-main);
+}
+
+.cmdHint {
+  color: var(--text-muted);
+  border: 1px solid var(--border-hard);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+}

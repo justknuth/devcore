@@ -1,0 +1,142 @@
+.feedContainer {
+  border: 1px solid var(--border-hard);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.feedHeader {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-hard);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--bg-highlight);
+}
+
+.feedTitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-accent);
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.feedList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.feedItem {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-soft);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  background-color: var(--bg-highlight);
+}
+
+.feedItem:last-child {
+  border-bottom: none;
+}
+
+.feedItem:hover {
+  background-color: var(--bg-highlight);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-base);
+  border: 1px solid var(--border-hard);
+  flex-shrink: 0;
+}
+
+.iconBlog { color: var(--accent-primary); }
+.iconForum { color: var(--accent-secondary); }
+.iconGit { color: var(--text-muted); }
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.message {
+  color: var(--text-main);
+  font-size: 14px;
+}
+
+.user {
+  color: var(--accent-primary);
+  font-weight: 500;
+}
+
+.highlight {
+  color: var(--text-accent);
+  font-weight: 500;
+}
+
+.date {
+  color: var(--text-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-top: 1px solid var(--border-hard);
+  background-color: var(--bg-base);
+}
+
+.pageInfo {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.pageControls {
+  display: flex;
+  gap: 8px;
+}
+
+.pageBtn {
+  background: transparent;
+  border: 1px solid var(--border-hard);
+  color: var(--text-muted);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.pageBtn:hover:not(:disabled) {
+  border-color: var(--text-main);
+  color: var(--text-main);
+  background-color: var(--bg-highlight);
+}
+
+.pageBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,67 @@
+.container {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--bg-base);
+}
+
+.editorArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.editorHeader {
+  height: 48px;
+  border-bottom: 1px solid var(--border-hard);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background-color: var(--bg-surface);
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fileName {
+  color: var(--text-accent);
+  font-size: 13px;
+}
+
+.cloneBtn {
+  background-color: var(--bg-highlight);
+  border: 1px solid var(--border-focus);
+  color: var(--text-accent);
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.cloneBtn:hover {
+  background-color: var(--border-focus);
+}
+
+.codeScrollArea {
+  flex: 1;
+  overflow: auto;
+  padding: 24px;
+}
+
+.codeContent {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-main);
+  tab-size: 4;
+}
